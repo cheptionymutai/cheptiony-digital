@@ -9,6 +9,12 @@
       "**/.*",
       "**/node_modules/**"
     ],
+    "redirects": [
+  { "source": "/renewed-mind", "destination": "/", "type": 302 },
+  { "source": "/renewed-mind.html", "destination": "/", "type": 302 },
+  { "source": "/book", "destination": "/", "type": 302 },
+  { "source": "/book.html", "destination": "/", "type": 302 }
+],
     "rewrites": [
       {
         "source": "/sitemap.xml",
